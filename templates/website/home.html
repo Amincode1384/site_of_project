@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENJINEX - ربات سرویس‌دهنده رستوران هوشمند</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'website/css/main.css' %}?v=5">
+</head>
+<body>
+    {% include 'website/preloader.html' %}
+    <!-- 1. Header -->
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo"><a href="{% url 'website:home' %}">ENJINEX</a></div>
+                <ul class="nav-links">
+                    <li><a href="#features">ویژگی‌ها</a></li>
+                    <li><a href="#how-it-works">چگونه کار می‌کند</a></li>
+                    <li><a href="#software">ارتباط نرم‌افزاری</a></li>
+                    <li><a href="#specifications">مشخصات فنی</a></li>
+                    <li><a href="#gallery">گالری</a></li>
+                    <li><a href="#purchase">خرید</a></li>
+                </ul>
+                <a href="{% url 'website:purchase' %}" class="btn-primary nav-btn">درخواست خرید</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Hero -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">ربات سرویس‌دهنده رستوران</div>
+                <h1>نسل جدید سرویس‌دهی رستورانی</h1>
+                <p>راهکاری هوشمند برای انتقال غذا از آشپزخانه به میز مشتریان.</p>
+                <p class="hero-sub">با ربات سرویس‌دهنده EnjiNex، فرآیند جابه‌جایی سفارش‌ها در رستوران را هوشمندتر و منظم‌تر تجربه کنید.</p>
+                <div class="hero-buttons">
+                    <a href="{% url 'website:purchase' %}" class="btn-primary">درخواست خرید</a>
+                    <a href="#features" class="btn-secondary">بررسی قابلیت‌ها</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-robot">
+                    <img src="{% static 'website/images/robot-main.png' %}" alt="ربات ENJINEX" style="max-width:400px; width:100%; height:auto; border-radius:12px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Product Introduction -->
+    <section class="product-intro" id="product">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01</span>
+                <h2>یک دستیار هوشمند برای رستوران شما</h2>
+                <p class="section-subtitle">ربات سرویس‌دهنده رستوران ENJINEX با ساختار حمل چندطبقه، سیستم کنترل الکترونیکی، سنسورهای تشخیص مانع و کنترل مأموریت براساس مقصد طراحی شده است.</p>
+            </div>
+            <div class="product-intro-content">
+                <div class="intro-left">
+                    <div class="intro-item"><span class="intro-number">01</span><h3>معرفی محصول</h3><p>ENJINEX یک ربات خودران سرویس‌دهی است که غذا و سفارش‌ها را از آشپزخانه به مقصدهای از پیش‌تعریف‌شده در رستوران منتقل می‌کند.</p></div>
+                    <div class="intro-item"><span class="intro-number">02</span><h3>هدف توسعه</h3><p>کمک به رستوران‌ها برای سازمان‌دهی بهتر فرآیند انتقال سفارش‌ها و کاهش رفت‌وآمدهای تکراری کارکنان.</p></div>
+                    <div class="intro-item"><span class="intro-number">03</span><h3>کاربرد در رستوران</h3><p>مناسب برای مجموعه‌هایی مانند رستوران، کافه رستوران و هتل که سفارش‌ها را از آشپزخانه به میزها ارسال می‌کنند.</p></div>
+                    <div class="intro-item"><span class="intro-number">04</span><h3>از آشپزخانه تا میز</h3><p>سفارش روی طبقات ربات قرار می‌گیرد، شماره میز تعیین می‌شود و ربات در مسیر تعریف‌شده به ایستگاه آن میز می‌رود.</p></div>
+                </div>
+                <div class="intro-right">
+                    <div class="intro-visual">
+                        <svg viewBox="0 0 300 200" aria-label="ربات حمل غذا">
+                            <rect width="300" height="200" fill="#EAF3FF" rx="10"/>
+                            <rect x="20" y="20" width="260" height="160" fill="#FFFFFF" rx="10"/>
+                            <rect x="80" y="60" width="140" height="80" fill="#2F8BF7" rx="5"/>
+                            <circle cx="150" cy="100" r="15" fill="#fff"/>
+                        </svg>
+                    </div>
+                    <div class="operational-value"><h4>ارزش عملیاتی</h4><p>فرآیند ارسال سفارش منظم‌تر، و زمان بیشتر کارکنان برای پذیرایی از مهمان.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Problem & Solution -->
+    <section class="problem-solution" id="problem-solution">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2>چالشی روزمره در سالن، راهکاری مهندسی‌شده</h2>
+                <p class="section-subtitle">انتقال سفارش از آشپزخانه به میز، کاری تکراری و پیوسته است. ENJINEX برای کمک به همین فرآیند طراحی شده است.</p>
+            </div>
+            <div class="problem-solution-content">
+                <div class="problem-side">
+                    <h3>چالش عملیاتی</h3>
+                    <ul class="challenges">
+                        <li>جابه‌جایی مداوم سفارش‌ها بین آشپزخانه و سالن، بخش قابل‌توجهی از زمان کارکنان را می‌گیرد.</li>
+                        <li>کارکنان سالن به‌جای ارتباط با مهمان، درگیر رفت‌وآمدهای تکراری حمل غذا می‌شوند.</li>
+                        <li>در ساعات شلوغی، نظم ارسال سفارش‌ها به میزهای مختلف به‌سختی حفظ می‌شود.</li>
+                        <li>رستوران‌ها به راهکاری نیاز دارند که با زیرساخت نرم‌افزاری فعلی‌شان سازگار باشد.</li>
+                    </ul>
+                </div>
+                <div class="solution-side">
+                    <h3>رویکرد ENJINEX</h3>
+                    <ul class="solutions">
+                        <li>ENJINEX برای انتقال سفارش‌ها از آشپزخانه به ایستگاه میزها طراحی شده تا این مسیر تکراری را بر عهده بگیرد.</li>
+                        <li>با سپردن بخشی از حمل‌ونقل به ربات، کارکنان می‌توانند روی پذیرایی و ارتباط با مهمان تمرکز کنند.</li>
+                        <li>تعیین مقصد براساس شماره میز و ثبت مأموریت، به ساختارمندتر شدن فرآیند ارسال کمک می‌کند.</li>
+                        <li>دو روش مدیریت پیش‌بینی شده است: اتصال API به سیستم فعلی یا استفاده از پنل اختصاصی ENJINEX.</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="disclaimer">* این بخش بیانگر اهداف طراحی محصول است؛ هیچ آمار یا ادعای عملکردی تأییدنشده‌ای ارائه نمی‌شود.</p>
+        </div>
+    </section>
+
+    <!-- 5. Key Features -->
+    <section class="key-features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2>قابلیت‌های کلیدی ربات</h2>
+                <p class="section-subtitle">قابلیت‌هایی که براساس طراحی فعلی محصول تعریف شده‌اند. موارد نرم‌افزاری با برچسب «برنامه‌ریزی‌شده» مشخص شده‌اند.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card"><div class="feature-badge">F/0 1</div><h3>حرکت در مسیرهای از پیش‌تعریف‌شده</h3><p>ربات بین آشپزخانه و ایستگاه‌های مقصد، در مسیرهایی که هنگام نصب تعریف می‌شوند حرکت می‌کند.</p></div>
+                <div class="feature-card"><div class="feature-badge">F/0 2</div><h3>تشخیص مانع</h3><p>سنسورهای تشخیص مانع، وجود افراد یا اشیا را در مسیر حرکت شناسایی می‌کنند.</p></div>
+                <div class="feature-card"><div class="feature-badge">F/0 3</div><h3>توقف ایمن</h3><p>در صورت تشخیص مانع، ربات حرکت خود را به‌صورت ایمن متوقف می‌کند.</p></div>
+                <div class="feature-card"><div class="feature-badge">F/0 4</div><h3>سیستم کنترل الکترونیکی</h3><p>یک سیستم کنترل الکترونیکی، حرکت، سنسورها و اجرای مأموریت را هماهنگ می‌کند.</p></div>
+                <div class="feature-card"><div class="feature-badge">F/0 5</div><h3>مقصد براساس شماره میز</h3><p>هر مأموریت با شماره میز مقصد تعریف می‌شود و ربات به ایستگاه همان میز می‌رود.</p></div>
+                <div class="feature-card"><div class="feature-badge">F/0 6</div><h3>حمل چندطبقه غذا</h3><p>ساختار چندطبقه امکان قرار دادن چند سفارش یا ظرف را در یک مأموریت فراهم می‌کند.</p></div>
+            </div>
+            <div class="planned-features">
+                <h3>برنامه‌ریزی‌شده</h3>
+                <div class="planned-cards">
+                    <div class="planned-card"><div class="planned-badge">برنامه‌ریزی‌شده</div><h4>اتصال به سیستم سفارش‌گیری</h4><p>امکان ارسال مأموریت از وب‌سایت یا نرم‌افزار سفارش‌گیری رستوران از طریق API.</p><pre class="api-snippet">POST /missions
+{ "table": 12, "order_id": "A-381" }
+// illustrative only — API not yet published</pre></div>
+                    <div class="planned-card"><div class="planned-badge">برنامه‌ریزی‌شده</div><h4>مدیریت مأموریت‌ها</h4><p>ثبت، صف‌بندی و پیگیری وضعیت مأموریت‌های ربات در یک زیرساخت مرکزی.</p><div class="mission-queue"><span>میز ۷ در صف</span><span>میز ۳ در صف</span><span>میز ۱۲ در حال انجام</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2>از آشپزخانه تا مقصد</h2>
+                <p class="section-subtitle">ربات بر اساس مسیرها و ایستگاه‌های مقصد از پیش‌تعریف شده کار می‌کند. فرآیند یک مأموریت در شش گام:</p>
+            </div>
+            <div class="mission-steps">
+                <div class="mission-step"><span class="step-number">01</span><h3>ایجاد درخواست تحویل</h3><p>سفارش آماده است و درخواست انتقال آن به میز ایجاد می‌شود.</p></div>
+                <div class="mission-step"><span class="step-number">02</span><h3>تعیین شماره میز مقصد</h3><p>شماره میز از سیستم سفارش‌گیری یا توسط کارکنان مشخص می‌شود.</p></div>
+                <div class="mission-step"><span class="step-number">03</span><h3>دریافت دستور توسط ربات</h3><p>سامانه ربات مأموریت جدید را دریافت می‌کند.</p></div>
+                <div class="mission-step"><span class="step-number">04</span><h3>حرکت در مسیر تعریف شده</h3><p>ربات در مسیر از پیش‌تعریف شده به سمت ایستگاه مقصد حرکت می‌کند.</p></div>
+                <div class="mission-step"><span class="step-number">05</span><h3>تشخیص مانع و توقف ایمن</h3><p>در صورت وجود مانع در مسیر، ربات به صورت ایمن توقف می‌کند.</p></div>
+                <div class="mission-step"><span class="step-number">06</span><h3>رسیدن به ایستگاه میز</h3><p>ربات به میز مقصد می‌رسد و سفارش تحویل گرفته می‌شود.</p></div>
+            </div>
+            <p class="design-note">* طراحی فعلی مبتنی بر مسیرهای از پیش‌تعریف‌شده است و ادعای ناوبری آزاد یا نقشه‌برداری پیشرفته محیط (SLAM) مطرح نمی‌شود.</p>
+        </div>
+    </section>
+
+    <!-- 7. Software & Integration -->
+    <section class="software-integration" id="software">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2>یک ربات، دو روش مدیریت</h2>
+                <p class="section-subtitle">EnjiNex برای رستوران‌هایی با زیرساخت نرم‌افزاری متفاوت طراحی شده است.</p>
+            </div>
+            <div class="integration-methods">
+                <div class="integration-method api-method">
+                    <div class="method-badge">روش A</div>
+                    <h3>اتصال به سیستم فعلی رستوران</h3>
+                    <p>اگر رستوران شما دارای وب‌سایت یا نرم‌افزار سفارش‌گیری است، می‌توانید با استفاده از API، فرآیند ارسال مأموریت به ربات را به سیستم فعلی خود متصل کنید.</p>
+                    <ul class="integration-points">
+                        <li>دریافت اطلاعات سفارش</li><li>دریافت شناسه میز مقصد</li><li>ارسال درخواست به پلتفرم مرکزی</li><li>مدیریت مأموریت‌های ربات</li><li>دریافت به‌روزرسانی وضعیت مأموریت</li>
+                    </ul>
+                </div>
+                <div class="integration-method panel-method">
+                    <div class="method-badge">روش B</div>
+                    <h3>مدیریت آسان با پنل اختصاصی</h3>
+                    <p>اگر سیستم سفارش‌گیری مستقل ندارید، کارکنان می‌توانند از پنل اختصاصی EnjiNex استفاده کنند.</p>
+                    <ul class="integration-points">
+                        <li>احراز هویت کارکنان</li><li>انتخاب میز</li><li>ثبت مأموریت</li><li>مشاهده وضعیت ربات</li><li>مشاهده صف مأموریت‌ها</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="consult-cta">
+                <p>برای بررسی روش اتصال مناسب رستوران خود با ما در ارتباط باشید.</p>
+                <a href="{% url 'website:purchase' %}" class="btn-primary">درخواست مشاوره</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Technical Specifications -->
+    <section class="technical-specifications" id="specifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2>مشخصات فنی محصول</h2>
+                <p class="section-subtitle">ربات در مرحله توسعه و بهینه‌سازی است. مقادیری که هنوز نهایی نشده‌اند با برچسب «در حال نهایی‌سازی» مشخص شده‌اند.</p>
+            </div>
+            <div class="specs-grid">
+                <div class="spec-category"><h3>S/ 01 ابعاد و وزن</h3><ul><li>ابعاد: در حال نهایی‌سازی</li><li>وزن ربات: در حال نهایی‌سازی</li><li>ظرفیت حمل: چند طبقه (تعداد در حال نهایی‌سازی)</li></ul></div>
+                <div class="spec-category"><h3>S/ 02 حرکت و ناوبری</h3><ul><li>سیستم حرکتی: چرخ دار (جزئیات در حال نهایی‌سازی)</li><li>سرعت: در حال نهایی‌سازی</li><li>ناوبری: مسیرهای از پیش‌تعریف شده</li></ul></div>
+                <div class="spec-category"><h3>S/ 03 ایمنی و کنترل</h3><ul><li>سنسورها: تشخیص مانع (نوع و تعداد در حال نهایی‌سازی)</li><li>رفتار: توقف ایمن</li><li>کنترل: الکترونیکی (جزئیات در حال نهایی‌سازی)</li></ul></div>
+                <div class="spec-category"><h3>S/ 04 انرژی</h3><ul><li>باتری: در حال نهایی‌سازی</li><li>شارژ: در حال نهایی‌سازی</li><li>کارکرد: در حال نهایی‌سازی</li></ul></div>
+                <div class="spec-category"><h3>S/ 05 ارتباطات</h3><ul><li>رابط: در حال نهایی‌سازی</li></ul></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Gallery -->
+    <section class="product-gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">07</span>
+                <h2>گالری محصول</h2>
+                <p class="section-subtitle">تصاویر فعلی، رندرهای مفهومی هستند و عکس واقعی محصول محسوب نمی‌شوند.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item"><div class="gallery-image"><img src="{% static 'website/images/gallery-three-quarter.jpg' %}" alt="نمای سه‌رخ ربات ENJINEX" loading="lazy"></div><span class="gallery-label">نمای سه‌رخ ربات</span></div>
+                <div class="gallery-item"><div class="gallery-image"><img src="{% static 'website/images/gallery-shelves.jpg' %}" alt="طبقات حمل غذا" loading="lazy"></div><span class="gallery-label">طبقات حمل غذا</span></div>
+                <div class="gallery-item"><div class="gallery-image"><img src="{% static 'website/images/gallery-side.jpg' %}" alt="نمای جانبی ربات" loading="lazy"></div><span class="gallery-label">نمای جانبی</span></div>
+                <div class="gallery-item"><div class="gallery-image"><img src="{% static 'website/images/gallery-wheels.jpg' %}" alt="پایه، چرخ‌ها و سنسور" loading="lazy"></div><span class="gallery-label">پایه، چرخ‌ها و سنسور</span></div>
+                <div class="gallery-item"><div class="gallery-image"><img src="{% static 'website/images/gallery-restaurant.jpg' %}" alt="ربات در محیط رستوران" loading="lazy"></div><span class="gallery-label">ربات در محیط رستوران</span></div>
+                <div class="gallery-item"><div class="gallery-image"><img src="{% static 'website/images/gallery-flow.jpg' %}" alt="نمودار جریان عملیات" loading="lazy"></div><span class="gallery-label">نمودار جریان عملیات</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Purchase CTA -->
+    <section class="purchase-cta" id="purchase">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-badge">ربات سرویس‌دهنده رستوران ENJINEX</div>
+                <h2>رستوران خود را برای آینده آماده کنید.</h2>
+                <p>برای دریافت اطلاعات بیشتر، بررسی شرایط نصب یا ثبت درخواست خرید ربات EnjiNex، فرم درخواست را تکمیل کنید.</p>
+                <div class="cta-steps">
+                    <div class="step"><span>1</span><span>کسب‌وکار</span></div>
+                    <div class="step"><span>2</span><span>اطلاعات خرید</span></div>
+                    <div class="step"><span>3</span><span>روش اتصال</span></div>
+                    <div class="step"><span>4</span><span>محیط نصب</span></div>
+                    <div class="step"><span>5</span><span>بازبینی و ثبت</span></div>
+                </div>
+                <a href="{% url 'website:purchase' %}" class="btn-primary">درخواست خرید</a>
+                <a href="{% url 'website:purchase' %}" class="btn-secondary">درخواست مشاوره</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. FAQ -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">09</span>
+                <h2>پرسش‌های متداول</h2>
+                <p class="section-subtitle">پاسخ‌ها وضعیت فعلی پروژه را منعکس می‌کنند.</p>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item"><div class="faq-question"><span class="faq-number">۰۱</span> هدف اصلی ربات ENJINEX چیست؟</div><div class="faq-answer">ربات سرویس‌دهنده رستوران ENJINEX برای انتقال غذا و سفارش‌ها از آشپزخانه به میزهای مشتریان طراحی شده است.</div></div>
+                <div class="faq-item"><div class="faq-question"><span class="faq-number">۰۲</span> آیا ربات در همه محیط‌های رستورانی قابل استفاده است؟</div><div class="faq-answer">ربات برای محیط‌هایی که مسیرهای حرکت از پیش‌تعریف شده‌اند مناسب است.</div></div>
+                <div class="faq-item"><div class="faq-question"><span class="faq-number">۰۳</span> آیا نصب ربات نیاز به تغییر مسیرهای رستوران دارد؟</div><div class="faq-answer">مسیرهای حرکت هنگام نصب تعریف می‌شوند.</div></div>
+                <div class="faq-item"><div class="faq-question"><span class="faq-number">۰۴</span> ربات شماره میز مقصد را چگونه دریافت می‌کند؟</div><div class="faq-answer">از طریق API به سیستم سفارش‌گیری یا پنل اختصاصی EnjiNex.</div></div>
+                <div class="faq-item"><div class="faq-question"><span class="faq-number">۰۵</span> آیا ربات به وب‌سایت فعلی رستوران متصل می‌شود؟</div><div class="faq-answer">در روش API، ربات به وب‌سایت یا نرم‌افزار سفارش‌گیری متصل می‌شود.</div></div>
+                <div class="faq-item"><div class="faq-question"><span class="faq-number">۰۶</span> اگر رستوران وب‌سایت سفارش‌گیری نداشته باشد چه می‌شود؟</div><div class="faq-answer">از پنل اختصاصی EnjiNex استفاده می‌شود.</div></div>
+                <div class="faq-item"><div class="faq-question"><span class="faq-number">۰۷</span> آیا در آینده امکان استفاده از چند ربات وجود دارد؟</div><div class="faq-answer">پشتیبانی از چند ربات در برنامه‌های آینده بررسی می‌شود.</div></div>
+                <div class="faq-item"><div class="faq-question"><span class="faq-number">۰۸</span> فرآیند نصب و راه‌اندازی چگونه است؟</div><div class="faq-answer">نصب و راه‌اندازی توسط تیم فنی EnjiNex انجام می‌شود.</div></div>
+                <div class="faq-item"><div class="faq-question"><span class="faq-number">۰۹</span> آیا ربات به اینترنت نیاز دارد؟</div><div class="faq-answer">برای عملکرد API نیاز به اتصال شبکه دارد.</div></div>
+                <div class="faq-item"><div class="faq-question"><span class="faq-number">۱۰</span> چه خدمات پشتیبانی ارائه خواهد شد؟</div><div class="faq-answer">خدمات پشتیبانی پس از نصب بر اساس قرارداد ارائه می‌شود.</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. Contact -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">10</span>
+                <h2>در ارتباط باشیم</h2>
+                <p class="section-subtitle">برای پرسش‌های عمومی یا درخواست اطلاعات بیشتر پیام بگذارید.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item"><div class="contact-icon">📞</div><div class="contact-detail"><h4>تلفن</h4><p>[در انتظار تأیید — به‌زودی اعلام می‌شود]</p></div></div>
+                    <div class="contact-item"><div class="contact-icon">✉️</div><div class="contact-detail"><h4>ایمیل</h4><p>[در انتظار تأیید — به‌زودی اعلام می‌شود]</p></div></div>
+                    <div class="contact-item"><div class="contact-icon">🌐</div><div class="contact-detail"><h4>شبکه‌های اجتماعی</h4><p>[در انتظار تأیید — به‌زودی اعلام می‌شود]</p></div></div>
+                </div>
+                <div class="contact-form-section">
+                    <h3>ثبت درخواست خرید</h3>
+                    <form method="POST" action="{% url 'website:contact' %}" class="contact-form">
+                        {% csrf_token %}
+                        <div class="form-row">
+                            <div class="form-group"><label for="id_name">نام *</label><input type="text" name="name" id="id_name" class="form-control" placeholder="نام شما" required></div>
+                            <div class="form-group"><label for="id_email">ایمیل *</label><input type="email" name="email" id="id_email" class="form-control" placeholder="example@email.com" required></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label for="id_phone">شماره تماس *</label><input type="tel" name="phone" id="id_phone" class="form-control" placeholder="۰۹xxxxxxxxx" required></div>
+                            <div class="form-group"><label for="id_subject">موضوع *</label><input type="text" name="subject" id="id_subject" class="form-control" placeholder="موضوع" required></div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group"><label for="id_message">پیام *</label><textarea name="message" id="id_message" class="form-control" rows="5" placeholder="پیام شما" required></textarea></div>
+                        </div>
+                        <button type="submit" class="btn-primary">ارسال پیام</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo"><a href="{% url 'website:home' %}">ENJINEX</a></div>
+                <p class="footer-description">ربات سرویس‌دهنده رستوران ENJINEX؛ راهکاری برای انتقال غذا از آشپزخانه به میز مشتریان. مهندسی تعاملی.</p>
+                <ul class="footer-links">
+                    <li><a href="#features">ویژگی‌ها</a></li>
+                    <li><a href="#how-it-works">چگونه کار می‌کند</a></li>
+                    <li><a href="#purchase">خرید</a></li>
+                    <li><a href="#contact">ارتباط</a></li>
+                </ul>
+                <p class="footer-copyright">© 2026 ENJINEX. همه‌ی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="بازگشت به بالای صفحه">↑</button>
+    <script src="{% static 'website/js/main.js' %}?v=5"></script>
+</body>
+</html>

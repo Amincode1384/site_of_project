@@ -1,0 +1,22 @@
+# Python / Django
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+media/
+.env
+
+# Local tooling / agent directories
+.claude/
+.freebuff/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/

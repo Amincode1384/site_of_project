@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENJINEX - درخواست خرید</title>
+    <link rel="stylesheet" href="{% static 'website/css/main.css' %}?v=5">
+</head>
+<body>
+    {% include 'website/preloader.html' %}
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="{% url 'website:home' %}">ENJINEX</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="{% url 'website:home' %}">خانه</a></li>
+                    <li><a href="{% url 'website:purchase' %}">درخواست خرید</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="purchase-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">08</span>
+                <h2>رستوران خود را برای آینده آماده کنید.</h2>
+                <p class="section-subtitle">برای دریافت اطلاعات بیشتر، بررسی شرایط نصب یا ثبت درخواست خرید ربات EnjiNex، فرم درخواست را تکمیل کنید. تکمیل فرم حدود چند دقیقه زمان می‌برد. فیلدهای ستاره‌دار الزامی هستند.</p>
+            </div>
+            <div class="purchase-form-wrapper">
+                <form method="POST" action="{% url 'website:purchase' %}" class="purchase-form" id="purchaseForm">
+                    {% csrf_token %}
+                    <div class="form-steps-indicator">
+                        <div class="step-indicator active" data-step="1">1 کسب‌وکار</div>
+                        <div class="step-indicator" data-step="2">2 اطلاعات خرید</div>
+                        <div class="step-indicator" data-step="3">3 روش اتصال</div>
+                        <div class="step-indicator" data-step="4">4 محیط نصب</div>
+                        <div class="step-indicator" data-step="5">5 بازبینی و ثبت</div>
+                    </div>
+
+                    <!-- Step 1: Business Info -->
+                    <div class="form-step active" data-step="1">
+                        <h3>کسب‌وکار</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="id_restaurant_name">نام رستوران / مجموعه *</label>
+                                <input type="text" name="restaurant_name" id="id_restaurant_name" class="form-control" placeholder="نام رستوران / مجموعه" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="id_contact_first_name">نام مسئول *</label>
+                                <input type="text" name="contact_first_name" id="id_contact_first_name" class="form-control" placeholder="نام" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="id_contact_last_name">نام خانوادگی مسئول *</label>
+                                <input type="text" name="contact_last_name" id="id_contact_last_name" class="form-control" placeholder="نام خانوادگی" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="id_phone">شماره تماس *</label>
+                                <input type="tel" name="phone" id="id_phone" class="form-control" placeholder="۰۹xxxxxxxxx" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="id_email">ایمیل (اختیاری)</label>
+                                <input type="email" name="email" id="id_email" class="form-control" placeholder="example@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="id_city">شهر *</label>
+                                <input type="text" name="city" id="id_city" class="form-control" placeholder="شهر" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="id_business_type">نوع کسب‌وکار *</label>
+                                <select name="business_type" id="id_business_type" class="form-control" required>
+                                    <option value="">انتخاب کنید</option>
+                                    <option value="restaurant">رستوران</option>
+                                    <option value="cafe_restaurant">کافه رستوران</option>
+                                    <option value="hotel">هتل</option>
+                                    <option value="other">سایر</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="id_address">آدرس مجموعه *</label>
+                                <textarea name="address" id="id_address" class="form-control" rows="3" placeholder="آدرس کامل مجموعه" required></textarea>
+                            </div>
+                        </div>
+                        <div class="form-nav">
+                            <button type="button" class="btn-secondary prev-btn" disabled>قبلی</button>
+                            <button type="button" class="btn-primary next-btn">بعدی</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Purchase Info -->
+                    <div class="form-step" data-step="2">
+                        <h3>اطلاعات خرید</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>نوع درخواست *</label>
+                                <div class="radio-options">
+                                    <label><input type="radio" name="request_type" value="purchase" required> درخواست خرید</label>
+                                    <label><input type="radio" name="request_type" value="consultation" required> درخواست مشاوره</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="id_installation_environment">محیط نصب</label>
+                                <textarea name="installation_environment" id="id_installation_environment" class="form-control" rows="3" placeholder="توضیح محیط نصب"></textarea>
+                            </div>
+                        </div>
+                        <div class="form-nav">
+                            <button type="button" class="btn-secondary prev-btn">قبلی</button>
+                            <button type="button" class="btn-primary next-btn">بعدی</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Integration Method -->
+                    <div class="form-step" data-step="3">
+                        <h3>روش اتصال</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>روش اتصال *</label>
+                                <div class="radio-options">
+                                    <label><input type="radio" name="integration_mode" value="api" required> اتصال API به سیستم فعلی</label>
+                                    <label><input type="radio" name="integration_mode" value="panel" required> پنل اختصاصی ENJINEX</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-nav">
+                            <button type="button" class="btn-secondary prev-btn">قبلی</button>
+                            <button type="button" class="btn-primary next-btn">بعدی</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Installation Environment -->
+                    <div class="form-step" data-step="4">
+                        <h3>محیط نصب</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="id_notes">توضیحات</label>
+                                <textarea name="notes" id="id_notes" class="form-control" rows="4" placeholder="توضیحات اضافی"></textarea>
+                            </div>
+                        </div>
+                        <div class="form-nav">
+                            <button type="button" class="btn-secondary prev-btn">قبلی</button>
+                            <button type="button" class="btn-primary next-btn">بعدی</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 5: Review & Submit -->
+                    <div class="form-step" data-step="5">
+                        <h3>بازبینی و ثبت</h3>
+                        <div class="review-summary" id="reviewSummary">
+                            <p>لطفاً اطلاعات وارد شده را بررسی کنید و سپس ثبت کنید.</p>
+                        </div>
+                        <div class="form-nav">
+                            <button type="button" class="btn-secondary prev-btn">قبلی</button>
+                            <button type="submit" class="btn-primary submit-btn">ثبت درخواست</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="{% url 'website:home' %}">ENJINEX</a>
+                </div>
+                <p class="footer-description">ربات سرویس‌دهنده رستوران ENJINEX؛ راهکاری برای انتقال غذا از آشپزخانه به میز مشتریان.</p>
+                <p class="footer-copyright">© 2026 ENJINEX. همه‌ی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{% static 'website/js/main.js' %}?v=5"></script>
+</body>
+</html>

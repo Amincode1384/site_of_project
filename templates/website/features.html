@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENJINEX - ویژگی‌ها</title>
+    <link rel="stylesheet" href="{% static 'website/css/main.css' %}?v=5">
+</head>
+<body>
+    {% include 'website/preloader.html' %}
+<header class="main-header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="{% url 'website:home' %}">ENJINEX</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="{% url 'website:home' %}#features">ویژگی‌ها</a></li>
+                    <li><a href="{% url 'website:home' %}#how-it-works">چگونه کار می‌کند</a></li>
+                    <li><a href="{% url 'website:purchase' %}">خرید</a></li>
+                </ul>
+                <a href="{% url 'website:purchase' %}" class="btn-primary nav-btn">درخواست خرید</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2>از آشپزخانه تا مقصد</h2>
+                <p class="section-subtitle">ربات بر اساس مسیرها و ایستگاه‌های مقصد از پیش‌تعریف شده کار می‌کند. فرآیند یک مأموریت در شش گام:</p>
+            </div>
+            <div class="mission-steps">
+                <div class="mission-step">
+                    <span class="step-number">01</span>
+                    <h3>ایجاد درخواست تحویل</h3>
+                    <p>سفارش آماده است و درخواست انتقال آن به میز ایجاد می‌شود.</p>
+                </div>
+                <div class="mission-step">
+                    <span class="step-number">02</span>
+                    <h3>تعیین شماره میز مقصد</h3>
+                    <p>شماره میز از سیستم سفارش‌گیری یا توسط کارکنان مشخص می‌شود.</p>
+                </div>
+                <div class="mission-step">
+                    <span class="step-number">03</span>
+                    <h3>دریافت دستور توسط ربات</h3>
+                    <p>سامانه ربات مأموریت جدید را دریافت می‌کند.</p>
+                </div>
+                <div class="mission-step">
+                    <span class="step-number">04</span>
+                    <h3>حرکت در مسیر تعریف شده</h3>
+                    <p>ربات در مسیر از پیش‌تعریف شده به سمت ایستگاه مقصد حرکت می‌کند.</p>
+                </div>
+                <div class="mission-step">
+                    <span class="step-number">05</span>
+                    <h3>تشخیص مانع و توقف ایمن</h3>
+                    <p>در صورت وجود مانع در مسیر، ربات به صورت ایمن توقف می‌کند.</p>
+                </div>
+                <div class="mission-step">
+                    <span class="step-number">06</span>
+                    <h3>رسیدن به ایستگاه میز</h3>
+                    <p>ربات به میز مقصد می‌رسد و سفارش تحویل گرفته می‌شود.</p>
+                </div>
+            </div>
+            <div class="work-flow">
+                <svg viewBox="0 0 600 100" aria-label="Flowchart of mission process">
+                    <polyline points="50,50 150,50 250,50 350,50 450,50 550,50" stroke="#2F8BF7" stroke-width="2" fill="none"/>
+                    <text x="100" y="55" fill="#4A5D78" font-size="11" text-anchor="middle">01</text>
+                    <text x="200" y="55" fill="#4A5D78" font-size="11" text-anchor="middle">02</text>
+                    <text x="300" y="55" fill="#4A5D78" font-size="11" text-anchor="middle">03</text>
+                    <text x="400" y="55" fill="#4A5D78" font-size="11" text-anchor="middle">04</text>
+                    <text x="500" y="55" fill="#4A5D78" font-size="11" text-anchor="middle">05</text>
+                    <text x="600" y="55" fill="#4A5D78" font-size="11" text-anchor="middle">06</text>
+                    <circle cx="75" cy="50" r="8" fill="#FFFFFF"/>
+                    <circle cx="175" cy="50" r="8" fill="#FFFFFF"/>
+                    <circle cx="275" cy="50" r="8" fill="#FFFFFF"/>
+                    <circle cx="375" cy="50" r="8" fill="#FFFFFF"/>
+                    <circle cx="475" cy="50" r="8" fill="#FFFFFF"/>
+                    <circle cx="575" cy="50" r="8" fill="#FFFFFF"/>
+                </svg>
+            </div>
+            <p class="design-note">* طراحی فعلی مبتنی بر مسیرهای از پیش‌تعریف‌شده است و ادعای ناوبری آزاد یا نقشه‌برداری پیشرفته محیط (SLAM) مطرح نمی‌شود.</p>
+        </div>
+    </section>
+
+    <!-- 5. Key Features -->
+    <section class="key-features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2>قابلیت‌های کلیدی ربات</h2>
+                <p class="section-subtitle">قابلیت‌هایی که براساس طراحی فعلی محصول تعریف شده‌اند. موارد نرم‌افزاری با برچسب «برنامه‌ریزی‌شده» مشخص شده‌اند.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card"><div class="feature-badge">F/0 1</div><h3>حرکت در مسیرهای از پیش‌تعریف‌شده</h3><p>ربات بین آشپزخانه و ایستگاه‌های مقصد، در مسیرهایی که هنگام نصب تعریف می‌شوند حرکت می‌کند.</p></div>
+                <div class="feature-card"><div class="feature-badge">F/0 2</div><h3>تشخیص مانع</h3><p>سنسورهای تشخیص مانع، وجود افراد یا اشیا را در مسیر حرکت شناسایی می‌کنند.</p></div>
+                <div class="feature-card"><div class="feature-badge">F/0 3</div><h3>توقف ایمن</h3><p>در صورت تشخیص مانع، ربات حرکت خود را به‌صورت ایمن متوقف می‌کند.</p></div>
+                <div class="feature-card"><div class="feature-badge">F/0 4</div><h3>سیستم کنترل الکترونیکی</h3><p>یک سیستم کنترل الکترونیکی، حرکت، سنسورها و اجرای مأموریت را هماهنگ می‌کند.</p></div>
+                <div class="feature-card"><div class="feature-badge">F/0 5</div><h3>مقصد براساس شماره میز</h3><p>هر مأموریت با شماره میز مقصد تعریف می‌شود و ربات به ایستگاه همان میز می‌رود.</p></div>
+                <div class="feature-card"><div class="feature-badge">F/0 6</div><h3>حمل چندطبقه غذا</h3><p>ساختار چندطبقه امکان قرار دادن چند سفارش یا ظرف را در یک مأموریت فراهم می‌کند.</p></div>
+            </div>
+            <div class="planned-features">
+                <h3>برنامه‌ریزی‌شده</h3>
+                <div class="planned-cards">
+                    <div class="planned-card"><div class="planned-badge">برنامه‌ریزی‌شده</div><h4>اتصال به سیستم سفارش‌گیری</h4><p>امکان ارسال مأموریت از وب‌سایت یا نرم‌افزار سفارش‌گیری رستوران از طریق API.</p><pre class="api-snippet">POST /missions
+{ "table": 12, "order_id": "A-381" }
+// illustrative only — API not yet published</pre></div>
+                    <div class="planned-card"><div class="planned-badge">برنامه‌ریزی‌شده</div><h4>مدیریت مأموریت‌ها</h4><p>ثبت، صف‌بندی و پیگیری وضعیت مأموریت‌های ربات در یک زیرساخت مرکزی.</p><div class="mission-queue"><span>میز ۷ در صف</span><span>میز ۳ در صف</span><span>میز ۱۲ در حال انجام</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="{% url 'website:home' %}">ENJINEX</a>
+                </div>
+                <p class="footer-description">
+                    ربات سرویس‌دهنده رستوران ENJINEX؛ راهکاری برای انتقال غذا از آشپزخانه به میز مشتریان.
+                </p>
+                <ul class="footer-links">
+                    <li><a href="{% url 'website:home' %}#features">ویژگی‌ها</a></li>
+                    <li><a href="{% url 'website:contact' %}">ارتباط</a></li>
+                </ul>
+                <p class="footer-copyright">© 2026 ENJINEX. همه‌ی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{% static 'website/js/main.js' %}?v=5"></script>
+</body>
+</html>

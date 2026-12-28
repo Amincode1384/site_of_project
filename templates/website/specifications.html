@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENJINEX - مشخصات فنی</title>
+    <link rel="stylesheet" href="{% static 'website/css/main.css' %}?v=5">
+</head>
+<body>
+    {% include 'website/preloader.html' %}
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="{% url 'website:home' %}">ENJINEX</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#features">ویژگی‌ها</a></li>
+                    <li><a href="#purchase">خرید</a></li>
+                </ul>
+                <a href="{% url 'website:purchase' %}" class="btn-primary nav-btn">درخواست خرید</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="technical-specifications" id="specifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2> مشخصات فنی محصول</h2>
+                <p class="section-subtitle">ربات در مرحله توسعه و بهینه‌سازی است. مقادیری که هنوز نهایی نشده‌اند با برچسب «در حال نهایی‌سازی» مشخص شده‌اند و هیچ مقدار تأییدنشده‌ای به‌عنوان مشخصه قطعی ارائه نمی‌شود.</p>
+            </div>
+            <div class="specs-grid">
+                <div class="spec-category">
+                    <h3>S/ 01 ابعاد و وزن</h3>
+                    <ul>
+                        <li>ابعاد (طول × عرض × ارتفاع): در حال نهایی‌سازی</li>
+                        <li>وزن ربات: در حال نهایی‌سازی</li>
+                        <li>قدرت تحمل: در حال نهایی‌سازی</li>
+                        <li>ظرفیت حمل غذا: چند طبقه (تعداد در حال نهایی‌سازی) بر اساس طراحی فعلی</li>
+                    </ul>
+                </div>
+                <div class="spec-category">
+                    <h3>S/ 02 حرکت و ناوبری</h3>
+                    <ul>
+                        <li>سیستم حرکتی: سیستم حرکتی چرخ دار (جزئیات در حال نهایی‌سازی) بر اساس طراحی فعلی</li>
+                        <li> سرعت حرکت: در حال نهایی‌سازی</li>
+                        <li>سیستم ناوبری: حرکت در مسیرهای از پیش‌تعریف شده به سمت ایستگاه‌های مقصد بر اساس طراحی فعلی</li>
+                    </ul>
+                </div>
+                <div class="spec-category">
+                    <h3>S/ 03 ایمنی و کنترل</h3>
+                    <ul>
+                        <li>سنسورها: سنسورهای تشخیص مانع (نوع و تعداد در حال نهایی‌سازی) بر اساس طراحی فعلی</li>
+                        <li>رفتار در برابر مانع: توقف ایمن هنگام تشخیص مانع بر اساس طراحی فعلی</li>
+                        <li>سیستم کنترل: سیستم کنترل الکترونیکی (جزئیات در حال نهایی‌سازی) بر اساس طراحی فعلی</li>
+                    </ul>
+                </div>
+                <div class="spec-category">
+                    <h3>S/ 04 انرژی</h3>
+                    <ul>
+                        <li>نوع باتری: در حال نهایی‌سازی</li>
+                        <li>زمان شارژ: در حال نهایی‌سازی</li>
+                        <li>مدت کارکرد: در حال نهایی‌سازی</li>
+                    </ul>
+                </div>
+                <div class="spec-category">
+                    <h3>S/ 05 ارتباطات</h3>
+                    <ul>
+                        <li>رابط ارتباطی: در حال نهایی‌سازی</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="{% url 'website:home' %}">ENJINEX</a>
+                </div>
+                <p class="footer-description">ربات سرویس‌دهنده رستوران ENJINEX؛ راهکاری برای انتقال غذا از آشپزخانه به میز مشتریان.</p>
+                <ul class="footer-links">
+                    <li><a href="#features">ویژگی‌ها</a></li>
+                    <li><a href="#contact">ارتباط</a></li>
+                </ul>
+                <p class="footer-copyright">© 2026 ENJINEX. همه‌ی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{% static 'website/js/main.js' %}?v=5"></script>
+</body>
+</html>

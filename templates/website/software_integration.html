@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENJINEX - ارتباط نرم‌افزاری</title>
+    <link rel="stylesheet" href="{% static 'website/css/main.css' %}?v=5">
+</head>
+<body>
+    {% include 'website/preloader.html' %}
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="{% url 'website:home' %}">ENJINEX</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#features">ویژگی‌ها</a></li>
+                    <li><a href="#purchase">خرید</a></li>
+                </ul>
+                <a href="{% url 'website:purchase' %}" class="btn-primary nav-btn">درخواست خرید</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="software-integration" id="software">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2>یک ربات، دو روش مدیریت</h2>
+                <p class="section-subtitle">EnjiNex برای رستوران‌هایی با زیرساخت نرم‌افزاری متفاوت طراحی شده است. می‌توانید ربات را به سیستم سفارش‌گیری فعلی خود متصل کنید یا از پنل اختصاصی مدیریت مأموریت‌ها استفاده کنید.</p>
+            </div>
+            <div class="integration-methods">
+                <div class="integration-method api-method">
+                    <div class="method-badge">روش A</div>
+                    <h3>اتصال به سیستم فعلی رستوران</h3>
+                    <p>اگر رستوران شما دارای وب‌سایت یا نرم‌افزار سفارش‌گیری است، می‌توانید با استفاده از API، فرآیند ارسال مأموریت به ربات را به سیستم فعلی خود متصل کنید.</p>
+                    <ul class="integration-points">
+                        <li>دریافت اطلاعات سفارش</li>
+                        <li>دریافت شناسه میز مقصد</li>
+                        <li>ارسال درخواست به پلتفرم مرکزی</li>
+                        <li>مدیریت مأموریت‌های ربات</li>
+                        <li>دریافت به‌روزرسانی وضعیت مأموریت</li>
+                    </ul>
+                    <div class="arch-diagram">
+                        <div class="diagram-box client">وب‌سایت / POS رستوران</div>
+                        <div class="diagram-box api">ENJINEX API</div>
+                        <div class="diagram-box mission">ربات ROBOT</div>
+                    </div>
+                </div>
+                <div class="integration-method panel-method">
+                    <div class="method-badge">روش B</div>
+                    <h3>مدیریت آسان با پنل اختصاصی</h3>
+                    <p>اگر سیستم سفارش‌گیری مستقل ندارید، کارکنان می‌توانند از پنل اختصاصی EnjiNex استفاده کنند و شماره میز مقصد را به صورت دستی وارد کنند.</p>
+                    <ul class="integration-points">
+                        <li>احراز هویت کارکنان</li>
+                        <li>انتخاب میز</li>
+                        <li>ثبت مأموریت</li>
+                        <li>مشاهده وضعیت ربات</li>
+                        <li>مشاهده صف مأموریت‌ها</li>
+                    </ul>
+                    <div class="preview-panel">
+                        <div class="panel-label">انتخاب میز مقصد</div>
+                        <div class="zone-numbers">۱ ۲ ۳ ۴ ۵ ۶ ۷ ۸ ۹ ۱۰ ۱۱ ۱۲</div>
+                        <div class="panel-action">ثبت مأموریت برای میز ۴</div>
+                        <div class="queue-label">صف مأموریت‌ها</div>
+                        <div class="queue-items">
+                            <span>میز ۹ جدید</span>
+                            <span>میز ۲ در صف</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="consult-cta">
+                <p>برای بررسی روش اتصال مناسب رستوران خود با ما در ارتباط باشید.</p>
+                <a href="{% url 'website:purchase' %}" class="btn-primary">درخواست مشاوره</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="{% url 'website:home' %}">ENJINEX</a>
+                </div>
+                <p class="footer-description">ربات سرویس‌دهنده رستوران ENJINEX؛ راهکاری برای انتقال غذا از آشپزخانه به میز مشتریان.</p>
+                <ul class="footer-links">
+                    <li><a href="#features">ویژگی‌ها</a></li>
+                    <li><a href="#contact">ارتباط</a></li>
+                </ul>
+                <p class="footer-copyright">© 2026 ENJINEX. همه‌ی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{% static 'website/js/main.js' %}?v=5"></script>
+</body>
+</html>

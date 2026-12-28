@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENJINEX - پرسش‌های متداول</title>
+    <link rel="stylesheet" href="{% static 'website/css/main.css' %}?v=5">
+</head>
+<body>
+    {% include 'website/preloader.html' %}
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="{% url 'website:home' %}">ENJINEX</a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="{% url 'website:home' %}">خانه</a></li>
+                    <li><a href="{% url 'website:purchase' %}">درخواست خرید</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">09</span>
+                <h2>پرسش‌های متداول</h2>
+                <p class="section-subtitle">پاسخ‌ها وضعیت فعلی پروژه را منعکس می‌کنند؛ مواردی که هنوز نهایی نشده‌اند به‌صورت شفاف مشخص شده‌اند.</p>
+            </div>
+            <div class="faq-accordion">
+                {% for faq in faqs %}
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span class="faq-number">۰{{ forloop.counter }}</span>
+                        {{ faq.question }}
+                    </div>
+                    <div class="faq-answer">{{ faq.answer }}</div>
+                </div>
+                {% empty %}
+                <div class="faq-item">
+                    <div class="faq-question">۰۱ هدف اصلی ربات ENJINEX چیست؟</div>
+                    <div class="faq-answer">ربات سرویس‌دهنده رستوران ENJINEX برای انتقال غذا و سفارش‌ها از آشپزخانه به میزهای مشتریان طراحی شده است.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">۰۲ آیا ربات در همه محیط‌های رستورانی قابل استفاده است؟</div>
+                    <div class="faq-answer">ربات برای محیط‌هایی که مسیرهای حرکت از پیش‌تعریف شده‌اند مناسب است. بررسی شرایط نصب توسط تیم ما انجام می‌شود.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">۰۳ آیا نصب ربات نیاز به تغییر مسیرهای رستوران دارد؟</div>
+                    <div class="faq-answer">مسیرهای حرکت هنگام نصب تعریف می‌شوند. تغییرات جزئی در محیط ممکن است نیاز باشد.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">۰۴ ربات شماره میز مقصد را چگونه دریافت می‌کند؟</div>
+                    <div class="faq-answer">از طریق API به سیستم سفارش‌گیری یا پنل اختصاصی EnjiNex.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">۰۵ آیا ربات به وب‌سایت فعلی رستوران متصل می‌شود؟</div>
+                    <div class="faq-answer">در روش API، ربات به وب‌سایت یا نرم‌افزار سفارش‌گیری متصل می‌شود.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">۰۶ اگر رستوران وب‌سایت سفارش‌گیری نداشته باشد چه می‌شود؟</div>
+                    <div class="faq-answer">از پنل اختصاصی EnjiNex استفاده می‌شود و کارکنان شماره میز را دستی وارد می‌کنند.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">۰۷ آیا در آینده امکان استفاده از چند ربات وجود دارد؟</div>
+                    <div class="faq-answer">پشتیبانی از چند ربات در برنامه‌های آینده بررسی می‌شود.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">۰۸ فرآیند نصب و راه‌اندازی چگونه است؟</div>
+                    <div class="faq-answer">نصب و راه‌اندازی توسط تیم فنی EnjiNex انجام می‌شود.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">۰۹ آیا ربات به اینترنت نیاز دارد؟</div>
+                    <div class="faq-answer">برای عملکرد API نیاز به اتصال شبکه دارد. مشخصات نهایی در حال تکمیل است.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">۱۰ چه خدمات پشتیبانی ارائه خواهد شد؟</div>
+                    <div class="faq-answer">خدمات پشتیبانی پس از نصب بر اساس قرارداد ارائه می‌شود.</div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="{% url 'website:home' %}">ENJINEX</a>
+                </div>
+                <p class="footer-description">ربات سرویس‌دهنده رستوران ENJINEX؛ راهکاری برای انتقال غذا از آشپزخانه به میز مشتریان.</p>
+                <p class="footer-copyright">© 2026 ENJINEX. همه‌ی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{% static 'website/js/main.js' %}?v=5"></script>
+</body>
+</html>
